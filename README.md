@@ -27,7 +27,7 @@ BPA/
 └── docs/                               # Informe técnico (informe_tecnico.md) y guía Power BI (powerbi.md)
 ```
 
-> En Windows `outputs/` y `Outputs/` son la misma carpeta; en Linux/macOS usar siempre `outputs/`.
+> En Linux/macOS las mayúsculas importan: el pipeline usa `outputs/` si existe y, si no, reutiliza `Outputs/` cuando esa sea la carpeta de datos disponible.
 
 ---
 

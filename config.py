@@ -7,9 +7,11 @@ BASE_DIR = Path(__file__).resolve().parent
 # Los CSV de origen viven en la raíz del proyecto; se puede sobreescribir con BPA_DATA_DIR.
 DATA_DIR = Path(os.environ.get("BPA_DATA_DIR", BASE_DIR))
 OUTPUTS_DIR = BASE_DIR / "outputs"
+if not OUTPUTS_DIR.is_dir() and (BASE_DIR / "Outputs").is_dir():
+    OUTPUTS_DIR = BASE_DIR / "outputs"
 MODELS_DIR = BASE_DIR / "models"
-LOGS_DIR = BASE_DIR / "Logs"
-PLOTS_DIR = LOGS_DIR / "Plots"
+LOGS_DIR = BASE_DIR / "logs"
+PLOTS_DIR = LOGS_DIR / "plots"
 
 RAW_FILES = {
     "cultivos": "crop_products_2000-2024.csv",

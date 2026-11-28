@@ -12,10 +12,10 @@ if data_override:
     DATA_DIR = (BASE_DIR / Path(data_override).expanduser()).resolve()
 else:
     DATA_DIR = LOCAL_RAW_DIR if LOCAL_RAW_DIR.is_dir() else BASE_DIR.parent
-OUTPUTS_DIR = BASE_DIR / "Outputs"
+OUTPUTS_DIR = BASE_DIR / "outputs"
 MODELS_DIR = BASE_DIR / "models"
-LOGS_DIR = BASE_DIR / "Logs"
-PLOTS_DIR = LOGS_DIR / "Plots"
+LOGS_DIR = BASE_DIR / "logs"
+PLOTS_DIR = LOGS_DIR / "plots"
 
 RAW_FILES = {
     "cultivos": "crop_products_2000-2024.csv",
